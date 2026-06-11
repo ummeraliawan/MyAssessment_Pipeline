@@ -1,0 +1,36 @@
+# Gradle files
+.gradle/
+build/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Android Studio files
+captures/
+.externalNativeBuild/
+.cxx/
+*.jks
+*.keystore
+*.pk8
+*.pem
+
+# Local configuration
+local.properties
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Misc
+*.log
+/app/build/
+/app/release/
